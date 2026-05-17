@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Teléfono Elvi</string>
+    <string name="title_contacts">Contactos</string>
+    <string name="action_call">LLAMAR</string>
+    <string name="loading_contacts">Cargando contactos…</string>
+    <string name="empty_contacts">No hay contactos para mostrar.</string>
+    <string name="permission_title">Permisos necesarios</string>
+    <string name="permission_message">Esta aplicación necesita acceso a sus contactos y al teléfono para poder llamar.</string>
+    <string name="permission_grant">DAR PERMISO</string>
+    <string name="permission_open_settings">ABRIR AJUSTES</string>
+    <string name="permission_denied_message">Para usar la aplicación, active los permisos en Ajustes.</string>
+    <string name="call_failed">No se pudo realizar la llamada.</string>
+    <string name="contact_no_number">Sin número</string>
+</resources>

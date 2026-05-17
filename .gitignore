@@ -1,0 +1,50 @@
+# Gradle
+.gradle/
+build/
+/captures
+.kotlin/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetSelector.xml
+.idea/deploymentTargetDropDown.xml
+.idea/runConfigurations.xml
+.idea/.name
+.idea/gradle.xml
+.idea/jarRepositories.xml
+.idea/misc.xml
+.idea/compiler.xml
+.idea/inspectionProfiles/
+.idea/dictionaries/
+.idea/shelf/
+
+# Local SDK / machine-specific config — must never be committed
+local.properties
+
+# Native builds
+.externalNativeBuild/
+.cxx/
+
+# Signing material — committing these would leak keys
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Build artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Logs / heap dumps / temp
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
